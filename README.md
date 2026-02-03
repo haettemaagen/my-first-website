@@ -1,6 +1,6 @@
-# Min Første Hjemmeside
+# Backstage Figma HTML Template
 
-Dette er et simpelt testprojekt til at lære HTML, CSS og JavaScript.
+En moderne HTML template baseret på Figma designs til at lære HTML, CSS og JavaScript.
 
 ## Funktioner
 
